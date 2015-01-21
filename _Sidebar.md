@@ -6,6 +6,6 @@
 * [[Enrollment File|Enrollment-File]] 
 * [[Medical Claims|Medical-Claims-File]] 
 * [[Pharmacy Claims File|Pharmacy-Claims-File]] 
-* [[Downloading a File from the API|Downloading-a-File-from-the-API]] 
+* [[Downloading Files from the API|Downloading-a-File-from-the-API]] 
 
 
