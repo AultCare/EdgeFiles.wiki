@@ -20,3 +20,4 @@ Once you have a populated view model you can generate an enrollment file by call
     	}
     }
 
+To download the resulting file, see [Downloading a File from the API](https://github.com/AultCare/EdgeFiles/wiki/Downloading-a-File-from-the-API).
