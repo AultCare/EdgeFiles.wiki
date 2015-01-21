@@ -1,0 +1,1 @@
+When this page is done it will explain how to use the EdgeFiles API to generate an Enrollment file to submit to your EDGE server.
